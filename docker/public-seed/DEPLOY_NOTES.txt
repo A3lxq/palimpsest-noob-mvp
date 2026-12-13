@@ -1,0 +1,9 @@
+Internal deploy notes -- ops only, never meant to go public.
+
+The 'deploy' Linux account has SSH enabled on this box for quick fixes
+between relaunches. Same password as the backup script's DB_PASS --
+nobody's rotated it since 2017.
+
+(Pulling this file out of the repo before the next deploy. --ops)
+
+Flag: FLAG3_PLACEHOLDER

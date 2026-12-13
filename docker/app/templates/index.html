@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head><title>Palimpsest Retail</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Palimpsest Retail</h1>
+  <p><em>Online since 2017. We've relaunched this site more times than we'd like to admit.</em></p>
+  <div style="border: 1px solid #999; padding: 1em; margin: 1em 0; background: #f6f6f6;">
+    Site notice: this build has been live a lot longer than it was supposed to.
+    Recon flag: {{ recon_flag }}
+  </div>
+  <h2>Products</h2>
+  <ul>
+    {% for p in products %}
+    <li>{{ p.name }} -- ${{ p.price }}</li>
+    {% endfor %}
+  </ul>
+  <p><a href="/changelog">Changelog</a></p>
+</body>
+</html>

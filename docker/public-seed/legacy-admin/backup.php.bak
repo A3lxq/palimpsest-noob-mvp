@@ -1,0 +1,12 @@
+<?php
+// Palimpsest Retail -- Build One backup/restore utility
+// Superseded by the ops team's own tooling, never deleted from disk.
+//
+// DB_HOST = 'localhost';
+// DB_USER = 'palimpsest';
+// DB_PASS = 'Palimpsest2017!';  // also the 'deploy' Linux account's password -- never rotated
+//
+// TODO: delete this before going live. (This never happened.)
+//
+// Flag: FLAG2_PLACEHOLDER
+?>
